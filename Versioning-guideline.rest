@@ -8,7 +8,7 @@ TLDR
 This document is a proposal that describes the syntax of the version name of any kind of ESGF stack component.
 
 X ; Y ; Z ; N  are zero or positive integers
-v ; a ; b ; rc are just symbols::
+v ; . ; a ; b ; rc are just symbols::
 
   vX.Y   aN   syntax for alpha releases
    ^ ^   bN   syntax for beta releases
@@ -54,6 +54,7 @@ Syntax of production release
 **vX.Y.Z**
 
 X ; Y ; Z: zero or positive integer values (can take more than one character ; start at zero).
+v ; . are just symbols.
 ex: v2.5.0
 
 Note: of course, we can add another level (we have just to describe the
@@ -117,6 +118,8 @@ These versions are associated to the version currently in development.
 * Beta syntax: **vX.YbN** where X ; Y ; N like alpha version but refers to a
   specific beta version.
 
+v ; . ; b ; a are just symbols.
+
 Examples: v2.5a10 and v2.5b9 are, respectively, an alpha and an beta version
 of the version v2.5 currently being in development.
 
@@ -130,6 +133,8 @@ The other rcs must not be distributed when the production release comes out.
 
 RC syntax: **vX.YrcN** , where X ; Y are like the syntax of the production release
 and N is also a zero or positive integer that refers to a specific release candidate.
+
+v ; . ; b ; a ; rc are just symbols.
 
 Example: v2.5rc9 is a release candidate of the version v2.5 currently being
 in development.
